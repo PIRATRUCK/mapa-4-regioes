@@ -54,7 +54,7 @@ for ck in out:
 
 meta = {
     'fonte': 'emplacamentos_detalhe_2026.csv (export Kayque)',
-    'snapshot': '2026-09-30',
+    'snapshot': '2026-11-16',
     'aviso': 'Detalhe complementar (fabricante/segmento/cliente) por cidade. Pode nao bater 1:1 com o total oficial do mapa (snapshots de datas diferentes).'
 }
 json.dump({'meta': meta, 'cidades': out}, open('cliente_detalhe.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
